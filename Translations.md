@@ -19,8 +19,10 @@ For localization to any language:
 2. Translate text inside string tags (`Text for translation` in example above) to chosen language
 3. Send it back via pull request, [issue](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/issues) or simply by e-mail
 
+You could use [Android Studio translation editor](https://developer.android.com/studio/write/translations-editor).
+
 Errors in existing translations could be simply fixed via github file edit action.
-You also could use [Android Studio translation editor](https://developer.android.com/studio/write/translations-editor).
+
 
 Availiable translations:
 
