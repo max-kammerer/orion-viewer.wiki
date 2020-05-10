@@ -26,15 +26,15 @@ For translation you also could use [Android Studio translation editor](https://d
 
 Availiable translations:
 
-*[Chinese](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-zh)
-*[English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values)
-*[French](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-fr)
-*[German](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-de)
-*[Hebrew](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-iw).
-*[Italian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-it)
-*[Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru)
-*[Spanish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-es)
-*[Ukrainian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ua)
+* [Chinese](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-zh)
+* [English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values)
+* [French](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-fr)
+* [German](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-de)
+* [Hebrew](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-iw).
+* [Italian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-it)
+* [Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru)
+* [Spanish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-es)
+* [Ukrainian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ua)
 
 
 Please use [English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values) or [Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru) resources as reference one for translations!
