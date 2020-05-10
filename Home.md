@@ -1,3 +1,3 @@
 Available topics:
 
-#Translations
+[[Translations]]
