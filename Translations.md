@@ -19,7 +19,7 @@ Each resource file is an xml file with a list of string tags that contains id of
 For localization to any language:
 1. Download preferred resource files or full project
 2. Translate text inside string tags ("Text for translation" in example above) to chosen language
-3. Send it back via github pull request, [github issue](https://github.com/max-kammerer/https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/issues) or simply with e-mail
+3. Send it back via github pull request, [github issue](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/issues) or simply with e-mail
 
 Errors in existing translations could be simply fixed withing github UI with file edit action.
 For translation you also could use [Android Studio translation editor](https://developer.android.com/studio/write/translations-editor)
