@@ -24,7 +24,7 @@ You could use [Android Studio translation editor](https://developer.android.com/
 Errors in existing translations could be simply fixed via github file edit action.
 
 
-Availiable translations:
+### Availiable translations:
 
 * [Chinese](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-zh) by Bruce Li
 * [English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values)
