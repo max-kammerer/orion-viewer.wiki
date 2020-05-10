@@ -9,7 +9,7 @@ These resources are located into [values](https://github.com/max-kammerer/orion-
 
 ...and so on.
 
-Each resource file is an xml file with a list of string tags that contains id of resource `resourceId`
+Each resource file is a xml file with a list of string tags that contains id of resource `resourceId`
 (which should stay unchanged) and localized text (in example below it's English localization):
 
 `<string name="resourceId">Text for translation</string>`
