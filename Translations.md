@@ -1,4 +1,5 @@
 You can contribute to application translation to new language or fix errors or missed string translation in available ones.
+
 There are several text resources to support localizations for different languages.
 This resources are placed into [values](orion-viewer/src/main/res/values) folder and split in several categories:
 * [menu.xml](orion-viewer/src/main/res/values/menu.xml) - menu resources
