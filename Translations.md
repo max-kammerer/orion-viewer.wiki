@@ -24,15 +24,15 @@ You also could use [Android Studio translation editor](https://developer.android
 
 Availiable translations:
 
-* [Chinese](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-zh)
+* [Chinese](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-zh) by Bruce Li
 * [English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values)
-* [French](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-fr)
-* [German](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-de)
-* [Hebrew](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-iw).
-* [Italian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-it)
+* [French](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-fr) by Claude Dellacherie
+* [German](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-de) by Johannes Römer
+* [Hebrew](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-iw) by Alexander Goldberg
+* [Italian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-it) by Alberto Pettarin
 * [Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru)
-* [Spanish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-es)
-* [Ukrainian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ua)
+* [Spanish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-es) by Marc Armengol
+* [Ukrainian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ua) by Yuriy Chorniy
 
 
 Please use [English](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values) or [Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru) resources as reference one for translations!
