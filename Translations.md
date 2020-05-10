@@ -1,7 +1,5 @@
-You can contribute to application translation to new language or fix errors or missed string translation in available ones.
-
-There are several text resources to support localizations for different languages.
-This resources are placed into [values](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values) folder and split in several categories:
+There are several text resources to support localization for different languages.
+These resources are located into [values](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values) folder and split in several categories:
 * [menu.xml](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values/menu.xml) - menu resources
 * [actions.xml](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values/actions.xml) - action resources (tap zones action description)
 * [help.xml](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values/help.xml) - help resources
@@ -12,17 +10,17 @@ This resources are placed into [values](https://github.com/max-kammerer/orion-vi
 ...and so on.
 
 Each resource file is an xml file with a list of string tags that contains id of resource `resourceId`
-(which should stay unchanged) and localized text (in example below it's english localization):
+(which should stay unchanged) and localized text (in example below it's English localization):
 
 `<string name="resourceId">Text for translation</string>`
 
 For localization to any language:
 1. Download preferred resource files or full project
-2. Translate text inside string tags ("Text for translation" in example above) to chosen language
-3. Send it back via github pull request, [github issue](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/issues) or simply with e-mail
+2. Translate text inside string tags (`Text for translation` in example above) to chosen language
+3. Send it back via pull request, [issue](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/issues) or simply by e-mail
 
-Errors in existing translations could be simply fixed withing github UI with file edit action.
-For translation you also could use [Android Studio translation editor](https://developer.android.com/studio/write/translations-editor)
+Errors in existing translations could be simply fixed via github file edit action.
+You also could use [Android Studio translation editor](https://developer.android.com/studio/write/translations-editor).
 
 Availiable translations:
 
