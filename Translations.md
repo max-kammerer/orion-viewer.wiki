@@ -28,7 +28,7 @@ Errors in existing translations could be simply fixed via github file edit actio
 Please note that in this setup you will not be able to build project, but can work with translation resources via Android Studio or any other editors.
 
 1. Download Android Studio [Android Studio](https://developer.android.com/studio) if you want to use it
-2. Check out project sources via *git* or [download it directly via zip archive](https://github.com/max-kammerer/orion-viewer/archive/refs/heads/master.zip)
+2. Check out project sources via *git* or [download it directly via zip archive](https://github.com/max-kammerer/orion-viewer/archive/refs/heads/master.zip)  
      `git clone https://github.com/max-kammerer/orion-viewer.git`  
 or if you have [configured ssh access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)  
    `git clone git@github.com:max-kammerer/orion-viewer.git`
