@@ -23,7 +23,7 @@ You could use [Android Studio translation editor](https://developer.android.com/
 
 Errors in existing translations could be simply fixed via github file edit action.
 
-#### Simplified local project setup
+### Simplified local project setup
 
 Please note that in this setup you will not be able to build project, but can work with translation resources via Android Studio or any other editors.
 
