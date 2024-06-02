@@ -32,8 +32,8 @@ Please note that in this setup you will not be able to build project, but can wo
      `git clone https://github.com/max-kammerer/orion-viewer.git`  
 or if you have [configured ssh access](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)  
    `git clone git@github.com:max-kammerer/orion-viewer.git`
-3. Open project in Android Studio (AS): *Main Menu/File/Open...* and select project folder to open.
-4. Now you can start work with [Android Translation Editor] (https://developer.android.com/studio/write/translations-editor)
+3. Open project in Android Studio: *Main Menu/File/Open...* and select project folder to open.
+4. Now you can start work with [Android Translation Editor](https://developer.android.com/studio/write/translations-editor)
 
 ### Availiable translations:
 
