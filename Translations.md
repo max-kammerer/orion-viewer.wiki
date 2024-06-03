@@ -45,7 +45,7 @@ or if you have [configured ssh access](https://docs.github.com/en/authentication
 * [Italian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-it) by Alberto Pettarin
 * [Russian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ru)
 * [Spanish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-es) by Marc Armengol
-* [Turkish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-tr)
+* [Turkish](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-tr) by Ali Beyaz
 * [Ukrainian](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values-ua) by Yuriy Chorniy
 
 
