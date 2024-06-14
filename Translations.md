@@ -1,3 +1,13 @@
+There are 2 different ways to contribute translations: via WebLate platform or via direct resource tranlation.
+
+## WebLate
+Using online translation platform [WebLate](https://hosted.weblate.org/projects/orion-viewer/), that suggests a lot of automation and tips. 
+
+ <img src="https://docs.weblate.org/en/latest/_images/secondary-language.webp" alt="Example" width="60%" height="60%">
+
+  
+## Direct resource translation
+
 There are several text resources to support localization for different languages.
 These resources are located into [values](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values) folder and split in several categories:
 * [menu.xml](https://github.com/max-kammerer/orion-viewer/tree/master/orion-viewer/src/main/res/values/menu.xml) - menu resources
